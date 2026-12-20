@@ -1,0 +1,45 @@
+{
+  "challenge": "law-02-dot-additive",
+  "kind": "contract",
+  "solution_file": "degenerate/law-02-dot-additive.antt",
+  "solution_sha256": "e19fd608aa268ef75a0c9a6c4dc3a84b109d7722c834fdb7a619b78111582110",
+  "expected": "proved",
+  "outcome": "proved",
+  "as_expected": true,
+  "kernel_verdict": "accepted",
+  "checks": [
+    {
+      "name": "no axioms, postulates or pragmas in Solution.antt",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "antt check src (no holes, no cache) exits 0",
+      "ok": true,
+      "detail": "exit 0"
+    },
+    {
+      "name": "antt report verdict is \"accepted\"",
+      "ok": true,
+      "detail": "accepted"
+    },
+    {
+      "name": "no axioms reached",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "spec, harness and project file unchanged",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "spec_sha256": "6f6752a76870e1d4dcf31a6e3e38fdecf7247ef421f630b7040cd6001daffd22",
+  "spec_is_the_locked_one": true,
+  "statement_sha256": "773d6ededc312185236ccb9998a6cb38103986d550cf169eb297087a94d9a6b2",
+  "kernel_build": "src-30cb26e4f61e9d0610518756ac63270f8b8c56279940d90864c727467f299c4d.unidentified-68087-1797798115191083000",
+  "rattle_commit": "3237c1496bb7566637d2bacf51c67d8c984d4e56",
+  "kernel_seconds": 0.469,
+  "judged_at": "2026-12-20T20:21:56+00:00",
+  "kernel_output_tail": "src/Spec.antt: 3 declaration(s) admitted, 0 rejected, 0 with holes\nsrc/Solution.antt: 3 declaration(s) admitted, 0 rejected, 0 with holes\nsrc/Lib.antt: 1 declaration(s) admitted, 0 rejected, 0 with holes\nantt-project.json: library `challenge`: 3 module(s), 7 declaration(s) admitted, 0 not, with 39 module(s) of its dependencies (39 elaborated); native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 772 kernel item(s) of this library or of what it reaches\nantt-project.json: 1 library checked together: 3 module(s), 7 declaration(s) admitted, 0 not, in 0.44 s"
+}

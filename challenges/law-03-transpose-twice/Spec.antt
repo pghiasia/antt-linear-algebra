@@ -1,0 +1,18 @@
+-- A transpose for 2×2 integer matrices.
+from native.Int use ℤ
+from std.Path use ◌≡◌
+
+-- A 2×2 integer matrix, read [[a, b], [c, d]].
+pub record M2 : Type 0 where
+  pub a : ℤ
+  pub b : ℤ
+  pub c : ℤ
+  pub d : ℤ
+
+-- Two matrices are equal when their four entries are.
+abbrev pub MatEq : M2 → M2 → Type 0
+MatEq A B = (A.a ≡ B.a) × (A.b ≡ B.b) × (A.c ≡ B.c) × (A.d ≡ B.d)
+
+pub record Contract : Type 0 where
+  pub transpose : M2 → M2
+  pub involutive : (A : M2) → MatEq (transpose (transpose A)) A

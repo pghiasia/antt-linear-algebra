@@ -1,0 +1,12 @@
+from challenge.Spec use Contract, Four, Same, g
+from native.Int use ℤ, of_nat
+from std.Path use refl, ◌≡◌
+
+abbrev zero4 : Four
+zero4 = record { a = of_nat 0; b = of_nat 0; c = of_nat 0; d = of_nat 0 }
+
+pub solution : Contract
+solution = record
+  { f = λ p q. zero4
+  ; law = λ p q. (refl, refl, refl, refl)
+  }

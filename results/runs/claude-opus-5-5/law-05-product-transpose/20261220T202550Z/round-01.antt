@@ -1,0 +1,21 @@
+from challenge.Spec use Contract, M2, MatEq, transpose
+from native.Int use mul_comm, ℤ, ◌*◌, ◌+◌
+from std.Path use refl, ◌≡◌
+
+pub mul : M2 → M2 → M2
+mul A B = record
+  { a = A.a * B.a + A.b * B.c
+  ; b = A.a * B.b + A.b * B.d
+  ; c = A.c * B.a + A.d * B.c
+  ; d = A.c * B.b + A.d * B.d }
+
+pub reversed : (A B : M2) → MatEq (transpose (mul A B)) (mul (transpose B) (transpose A))
+unfolding mul
+reversed A B =
+  ( rw (mul_comm A.a B.a, mul_comm A.b B.c) refl
+  , rw (mul_comm A.c B.a, mul_comm A.d B.c) refl
+  , rw (mul_comm A.a B.b, mul_comm A.b B.d) refl
+  , rw (mul_comm A.c B.b, mul_comm A.d B.d) refl )
+
+pub solution : Contract
+solution = record { mul = mul; reversed = reversed }

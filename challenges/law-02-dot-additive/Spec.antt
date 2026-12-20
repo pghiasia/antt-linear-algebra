@@ -1,0 +1,16 @@
+-- A dot product for vectors in ℤ².
+from native.Int use ℤ, ◌+◌
+from std.Path use ◌≡◌
+
+-- A vector (x, y) with integer entries.
+pub record V2 : Type 0 where
+  pub x : ℤ
+  pub y : ℤ
+
+-- The sum u + v, entry by entry.
+abbrev pub vadd : V2 → V2 → V2
+vadd u v = record { x = u.x + v.x; y = u.y + v.y }
+
+pub record Contract : Type 0 where
+  pub dot : V2 → V2 → ℤ
+  pub additive : (u v w : V2) → dot (vadd u v) w ≡ dot u w + dot v w

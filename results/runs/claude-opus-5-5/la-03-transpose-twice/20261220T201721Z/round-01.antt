@@ -1,0 +1,5 @@
+from challenge.Spec use Claim
+from std.Path use refl
+
+pub proof : Claim
+proof A = (refl, refl, refl, refl)

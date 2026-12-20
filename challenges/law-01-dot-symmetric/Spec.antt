@@ -1,0 +1,12 @@
+-- A dot product for vectors in ℤ².
+from native.Int use ℤ
+from std.Path use ◌≡◌
+
+-- A vector (x, y) with integer entries.
+pub record V2 : Type 0 where
+  pub x : ℤ
+  pub y : ℤ
+
+pub record Contract : Type 0 where
+  pub dot : V2 → V2 → ℤ
+  pub symmetric : (u v : V2) → dot u v ≡ dot v u

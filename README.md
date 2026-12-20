@@ -1,13 +1,10 @@
 # Proved is not the same as correct: 2×2 linear algebra in AnTT
 
-**In short.** A proof checker confirms that a proof fits a statement. It has no opinion on whether the
-statement is the one you meant. This repository tests that gap on 2×2 matrices, using
-[AnTT](https://github.com/anthropics/rattle/tree/main/antt), the proof assistant Anthropic released in
-December 2026 beside its research language Rattle. Claude writes proofs of eight textbook facts and AnTT
-judges them. Then a "determinant" that returns 1 for every matrix goes in front of the same checker,
-against a spec that says only det (AB) = det A · det B.
+A small, reproducible experiment with [AnTT](https://github.com/anthropics/rattle/tree/main/antt), the proof
+assistant that Anthropic released in December 2026 beside its research language Rattle.
 
-The four parts:
+A proof kernel can tell you that a proof matches a statement. It cannot tell you that the statement is the
+one you meant. This project measures both halves on facts from an undergraduate linear algebra course:
 
 1. **Can a model prove them?** Claude gets eight statements about vectors in ℤ² and 2×2 integer matrices,
    from "the dot product is symmetric" to "det (AB) = det A · det B". AnTT's kernel judges every attempt.
@@ -83,4 +80,6 @@ of memory for its build.
 - Anthropic's own Rattle skill warns agents that a weak contract still verifies, and recommends sabotaging
   the implementation to see whether the build notices. Part C does that for algebraic laws.
 
+## License
 
+Not chosen yet. Pick one before publishing.

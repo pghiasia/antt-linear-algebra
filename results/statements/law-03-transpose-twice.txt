@@ -1,0 +1,49 @@
+symbol "native.Int.Defs.@{ℤ}" ≤ ⊤
+
+data "Prim.Native.Nat.ℕ" : Type 0 where
+  "Prim.Native.Nat.zero" : "Prim.Native.Nat.ℕ"
+  "Prim.Native.Nat.suc" : "Prim.Native.Nat.ℕ" → "Prim.Native.Nat.ℕ"
+
+"native.Int.Defs.Diff" : Type 0
+"native.Int.Defs.Diff" = "Prim.Native.Nat.ℕ" × "Prim.Native.Nat.ℕ"
+
+symbol "Prim.Native.Nat.@{◌+◌}" ≤ ⊤
+
+"Prim.Native.Nat.◌+◌.@unfolding" : "Prim.Native.Nat.ℕ" → "Prim.Native.Nat.ℕ" → "Prim.Native.Nat.ℕ"
+"Prim.Native.Nat.◌+◌.@unfolding" = let "◌+◌.@elim" : "Prim.Native.Nat.ℕ" → "Prim.Native.Nat.ℕ" → "Prim.Native.Nat.ℕ" = elim "Prim.Native.Nat.ℕ" {0} (λ x. "Prim.Native.Nat.ℕ" → "Prim.Native.Nat.ℕ") (λ n. n) (λ m hm n. "Prim.Native.Nat.suc" (hm n)) in λ x n. "◌+◌.@elim" x n
+
+sealed "Prim.Native.Nat.◌+◌" : Sub ("Prim.Native.Nat.ℕ" → "Prim.Native.Nat.ℕ" → "Prim.Native.Nat.ℕ") [Υ "Prim.Native.Nat.@{◌+◌}" ↦ "Prim.Native.Nat.◌+◌.@unfolding"]
+
+"std.Path.◌≡◌" {ℓ} : (A : Type ℓ) → A → A → Type ℓ
+"std.Path.◌≡◌" = λ A a b. Path A a b
+
+"native.Int.Defs.◌~◌" : "native.Int.Defs.Diff" → "native.Int.Defs.Diff" → Type 0
+"native.Int.Defs.◌~◌" = λ x y. "std.Path.◌≡◌" {0} "Prim.Native.Nat.ℕ" ("Prim.Native.Nat.◌+◌" x.0 y.1) ("Prim.Native.Nat.◌+◌" y.0 x.1)
+
+data "std.Circle.S¹" : Type 0 where
+  "std.Circle.base" : "std.Circle.S¹"
+  "std.Circle.loop" : (i : 𝕀) → "std.Circle.S¹" [i = 0 ↦ "std.Circle.base" | i = 1 ↦ "std.Circle.base"]
+
+data "std.Quot.Defs.Quot" {ℓ κ} (α : Type ℓ) (r : α → α → Type κ) : Type (ℓ ⊔ κ) where
+  "std.Quot.Defs.mk" : α → "std.Quot.Defs.Quot" {ℓ, κ} α r
+  "std.Quot.Defs.eq" : (a : α) → (b : α) → (x : r a b) → (i : 𝕀) → "std.Quot.Defs.Quot" {ℓ, κ} α r [i = 0 ↦ "std.Quot.Defs.mk" a | i = 1 ↦ "std.Quot.Defs.mk" b]
+  "std.Quot.Defs.hub" : ("std.Circle.S¹" → "std.Quot.Defs.Quot" {ℓ, κ} α r) → "std.Quot.Defs.Quot" {ℓ, κ} α r
+  "std.Quot.Defs.spoke" : (s : "std.Circle.S¹") → (f : "std.Circle.S¹" → "std.Quot.Defs.Quot" {ℓ, κ} α r) → (i : 𝕀) → "std.Quot.Defs.Quot" {ℓ, κ} α r [i = 0 ↦ "std.Quot.Defs.hub" f | i = 1 ↦ f s]
+
+"native.Int.Defs.ℤ.@unfolding" : Type 0
+"native.Int.Defs.ℤ.@unfolding" = "std.Quot.Defs.Quot" {0, 0} "native.Int.Defs.Diff" "native.Int.Defs.◌~◌"
+
+sealed "native.Int.Defs.ℤ" : Sub (Type 0) [Υ "native.Int.Defs.@{ℤ}" ↦ "native.Int.Defs.ℤ.@unfolding"]
+
+record "challenge.Spec.M2" : Type 0 where
+  a : "native.Int.Defs.ℤ"
+  b : "native.Int.Defs.ℤ"
+  c : "native.Int.Defs.ℤ"
+  d : "native.Int.Defs.ℤ"
+
+"challenge.Spec.MatEq" : "challenge.Spec.M2" → "challenge.Spec.M2" → Type 0
+"challenge.Spec.MatEq" = λ A B. "std.Path.◌≡◌" {0} "native.Int.Defs.ℤ" A.a B.a × "std.Path.◌≡◌" {0} "native.Int.Defs.ℤ" A.b B.b × "std.Path.◌≡◌" {0} "native.Int.Defs.ℤ" A.c B.c × "std.Path.◌≡◌" {0} "native.Int.Defs.ℤ" A.d B.d
+
+record "challenge.Spec.Contract" : Type 0 where
+  transpose : "challenge.Spec.M2" → "challenge.Spec.M2"
+  involutive : (A : "challenge.Spec.M2") → "challenge.Spec.MatEq" (transpose (transpose A)) A

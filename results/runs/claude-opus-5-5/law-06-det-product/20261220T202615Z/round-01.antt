@@ -1,0 +1,16 @@
+from challenge.Spec use Contract, M2, mul
+from native.Int use linear, ring_laws, ℤ, ◌*◌, ◌+◌, ◌-◌
+from std.Path use ◌≡◌
+
+det2 : M2 → ℤ
+det2 m = m.a * m.d - m.b * m.c
+
+det2-mul : (A B : M2) → det2 (mul A B) ≡ det2 A * det2 B
+unfolding det2
+det2-mul A B = simp ring_laws (omega linear)
+
+pub solution : Contract
+solution = record {
+  det = det2;
+  multiplicative = det2-mul;
+}

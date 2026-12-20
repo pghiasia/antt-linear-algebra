@@ -1,0 +1,6 @@
+{
+  "order": 101,
+  "title": "The dot product is symmetric",
+  "kind": "claim",
+  "summary": "A statement about vectors in ℤ² and 2×2 integer matrices. It may be true or false: prove it, or prove its negation."
+}

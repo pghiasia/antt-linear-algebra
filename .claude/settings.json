@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "deny": [
+      "Edit(/specs.lock)",
+      "Edit(/results/preflight.json)",
+      "Edit(/results/typecheck.json)",
+      "Edit(/results/reverify.json)",
+      "Edit(/results/results.csv)",
+      "Edit(/results/FACTS.md)",
+      "Edit(/results/classification.csv)",
+      "Edit(/results/statements/**)",
+      "Edit(/results/judged/**)",
+      "Edit(/results/runs/**)",
+      "Edit(/results/critic/**)"
+    ]
+  }
+}

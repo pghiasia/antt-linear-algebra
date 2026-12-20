@@ -1,0 +1,5 @@
+-- A hole is not a proof. The gate must refuse this.
+from challenge.Spec use Claim
+
+pub proof : Claim
+proof = ?todo

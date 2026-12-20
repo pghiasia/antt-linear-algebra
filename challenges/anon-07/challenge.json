@@ -1,0 +1,6 @@
+{
+  "order": 123,
+  "title": "A function and a law (07)",
+  "kind": "contract",
+  "summary": "Implement `f` and prove `law`."
+}

@@ -1,0 +1,15 @@
+from challenge.Spec use Contract, V2
+from native.Int use mul_comm, ℤ, ◌*◌, ◌+◌
+from std.Path use ap, ◌∙◌, ◌≡◌
+
+pub dot : V2 → V2 → ℤ
+dot u v = u.x * v.x + u.y * v.y
+
+pub symmetric : (u v : V2) → dot u v ≡ dot v u
+unfolding dot
+symmetric u v =
+  ap (λ a. a + u.y * v.y) (mul_comm u.x v.x)
+    ∙ ap (λ b. v.x * u.x + b) (mul_comm u.y v.y)
+
+pub solution : Contract
+solution = record { dot = dot; symmetric = symmetric }

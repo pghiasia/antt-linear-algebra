@@ -1,0 +1,11 @@
+# Machine-specific paths, written by tools/setup.sh
+.env
+
+# Anthropic's AnTT skill is copied in by tools/setup.sh; it lives in the rattle repository
+.claude/skills/antt/
+.claude/settings.local.json
+CLAUDE.local.md
+
+__pycache__/
+*.pyc
+.DS_Store

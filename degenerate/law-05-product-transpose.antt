@@ -1,0 +1,14 @@
+-- A "product" that is always the zero matrix. The transpose of zero is zero, so the contract accepts it.
+from challenge.Spec use Contract, M2, MatEq, transpose
+from native.Int use 𝟘
+from std.Path use refl, ◌≡◌
+
+zero_product : M2 → M2 → M2
+zero_product A B = record { a = 𝟘; b = 𝟘; c = 𝟘; d = 𝟘 }
+
+zero_product-reversed : (A B : M2) → MatEq (transpose (zero_product A B)) (zero_product (transpose B) (transpose A))
+unfolding zero_product
+zero_product-reversed A B = (refl, refl, refl, refl)
+
+pub solution : Contract
+solution = record { mul = zero_product; reversed = zero_product-reversed }

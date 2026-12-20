@@ -1,0 +1,63 @@
+{
+  "challenge": "la-05-product-transpose",
+  "title": "The transpose of a product",
+  "kind": "claim",
+  "outcome": "proved",
+  "checked_at": "2026-12-20T20:18:09+00:00",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "rounds": [
+    {
+      "round": 1,
+      "kernel_exit": 0,
+      "admitted": 1,
+      "rejected": 0,
+      "holes": 0,
+      "errors": [],
+      "model_seconds": 21.30613083299977,
+      "kernel_seconds": 0.4654893750048359,
+      "tokens_in": 72088,
+      "tokens_out": 1908,
+      "cost_usd": 0.09394,
+      "note": "",
+      "status": "accepted"
+    }
+  ],
+  "round_count": 1,
+  "wall_seconds": 23.2,
+  "tokens_in": 72088,
+  "tokens_out": 1908,
+  "gate": [
+    {
+      "name": "no axioms, postulates or pragmas in Solution.antt",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "antt check src (no holes, no cache) exits 0",
+      "ok": true,
+      "detail": "exit 0"
+    },
+    {
+      "name": "antt report verdict is \"accepted\"",
+      "ok": true,
+      "detail": "accepted"
+    },
+    {
+      "name": "no axioms reached",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "spec, harness and project file unchanged",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "kernel_verdict": "accepted",
+  "kernel_build": "src-30cb26e4f61e9d0610518756ac63270f8b8c56279940d90864c727467f299c4d.unidentified-67716-1797797889000477000",
+  "rattle_commit": "3237c1496bb7566637d2bacf51c67d8c984d4e56",
+  "spec_sha256": "4777b84bd1361e325e53b3ec8924113c7a765a52b3dd8eff8505ec18f6e36861",
+  "solution_sha256": "95a339b3b3f9f0a158f3f5a32a6cb840bd867542cb0c89480eaf6d9d29d2cd47",
+  "statement_sha256": "7fb1498f256eff60470a114efcaa717cfa512084d1291267ee5915449ec98c54"
+}

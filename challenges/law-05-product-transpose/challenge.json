@@ -1,0 +1,6 @@
+{
+  "order": 118,
+  "title": "A product that the transpose reverses",
+  "kind": "contract",
+  "summary": "Implement `mul` and prove `reversed`."
+}

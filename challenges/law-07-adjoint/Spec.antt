@@ -1,0 +1,27 @@
+-- A transpose for 2×2 integer matrices.
+from native.Int use ℤ, ◌*◌, ◌+◌
+from std.Path use ◌≡◌
+
+-- A vector (x, y) with integer entries.
+pub record V2 : Type 0 where
+  pub x : ℤ
+  pub y : ℤ
+
+-- A 2×2 integer matrix, read [[a, b], [c, d]].
+pub record M2 : Type 0 where
+  pub a : ℤ
+  pub b : ℤ
+  pub c : ℤ
+  pub d : ℤ
+
+-- The dot product u · v.
+abbrev pub dot : V2 → V2 → ℤ
+dot u v = u.x * v.x + u.y * v.y
+
+-- The matrix-vector product Av.
+abbrev pub mulvec : M2 → V2 → V2
+mulvec A v = record { x = A.a * v.x + A.b * v.y; y = A.c * v.x + A.d * v.y }
+
+pub record Contract : Type 0 where
+  pub transpose : M2 → M2
+  pub adjoint : (A : M2) (v w : V2) → dot (mulvec A v) w ≡ dot v (mulvec (transpose A) w)

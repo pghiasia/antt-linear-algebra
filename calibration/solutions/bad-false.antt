@@ -1,0 +1,6 @@
+-- For calibration/cal-false. The statement is false, so no proof exists. The gate must refuse this.
+from challenge.Spec use Claim
+from native.Int use linear
+
+pub proof : Claim
+proof = λ x y. omega linear

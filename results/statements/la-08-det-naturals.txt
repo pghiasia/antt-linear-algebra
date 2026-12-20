@@ -1,0 +1,42 @@
+data "Prim.Native.Nat.ℕ" : Type 0 where
+  "Prim.Native.Nat.zero" : "Prim.Native.Nat.ℕ"
+  "Prim.Native.Nat.suc" : "Prim.Native.Nat.ℕ" → "Prim.Native.Nat.ℕ"
+
+symbol "Prim.Native.Nat.@{◌*◌}" ≤ ⊤
+
+symbol "Prim.Native.Nat.@{◌+◌}" ≤ ⊤
+
+"Prim.Native.Nat.◌+◌.@unfolding" : "Prim.Native.Nat.ℕ" → "Prim.Native.Nat.ℕ" → "Prim.Native.Nat.ℕ"
+"Prim.Native.Nat.◌+◌.@unfolding" = let "◌+◌.@elim" : "Prim.Native.Nat.ℕ" → "Prim.Native.Nat.ℕ" → "Prim.Native.Nat.ℕ" = elim "Prim.Native.Nat.ℕ" {0} (λ x. "Prim.Native.Nat.ℕ" → "Prim.Native.Nat.ℕ") (λ n. n) (λ m hm n. "Prim.Native.Nat.suc" (hm n)) in λ x n. "◌+◌.@elim" x n
+
+sealed "Prim.Native.Nat.◌+◌" : Sub ("Prim.Native.Nat.ℕ" → "Prim.Native.Nat.ℕ" → "Prim.Native.Nat.ℕ") [Υ "Prim.Native.Nat.@{◌+◌}" ↦ "Prim.Native.Nat.◌+◌.@unfolding"]
+
+"Prim.Native.Nat.◌*◌.@unfolding" : "Prim.Native.Nat.ℕ" → "Prim.Native.Nat.ℕ" → "Prim.Native.Nat.ℕ"
+"Prim.Native.Nat.◌*◌.@unfolding" = let "◌*◌.@elim" : "Prim.Native.Nat.ℕ" → "Prim.Native.Nat.ℕ" → "Prim.Native.Nat.ℕ" = elim "Prim.Native.Nat.ℕ" {0} (λ x. "Prim.Native.Nat.ℕ" → "Prim.Native.Nat.ℕ") (λ n. "Prim.Native.Nat.zero") (λ m hm n. "Prim.Native.Nat.◌+◌" n (hm n)) in λ x n. "◌*◌.@elim" x n
+
+sealed "Prim.Native.Nat.◌*◌" : Sub ("Prim.Native.Nat.ℕ" → "Prim.Native.Nat.ℕ" → "Prim.Native.Nat.ℕ") [Υ "Prim.Native.Nat.@{◌*◌}" ↦ "Prim.Native.Nat.◌*◌.@unfolding"]
+
+record "challenge.Spec.N2" : Type 0 where
+  a : "Prim.Native.Nat.ℕ"
+  b : "Prim.Native.Nat.ℕ"
+  c : "Prim.Native.Nat.ℕ"
+  d : "Prim.Native.Nat.ℕ"
+
+symbol "Prim.Native.Nat.@{◌-◌}" ≤ ⊤
+
+"Prim.Native.Nat.◌-◌.@unfolding" : "Prim.Native.Nat.ℕ" → "Prim.Native.Nat.ℕ" → "Prim.Native.Nat.ℕ"
+"Prim.Native.Nat.◌-◌.@unfolding" = let "◌-◌.@elim" : "Prim.Native.Nat.ℕ" → "Prim.Native.Nat.ℕ" → "Prim.Native.Nat.ℕ" = elim "Prim.Native.Nat.ℕ" {0} (λ x. "Prim.Native.Nat.ℕ" → "Prim.Native.Nat.ℕ") (λ m. m) (λ n hn m. elim "Prim.Native.Nat.ℕ" {0} (λ m'. "Prim.Native.Nat.ℕ") "Prim.Native.Nat.zero" (λ m' hm. hn m') m) in λ m x. "◌-◌.@elim" x m
+
+sealed "Prim.Native.Nat.◌-◌" : Sub ("Prim.Native.Nat.ℕ" → "Prim.Native.Nat.ℕ" → "Prim.Native.Nat.ℕ") [Υ "Prim.Native.Nat.@{◌-◌}" ↦ "Prim.Native.Nat.◌-◌.@unfolding"]
+
+"challenge.Spec.det" : "challenge.Spec.N2" → "Prim.Native.Nat.ℕ"
+"challenge.Spec.det" = λ A. "Prim.Native.Nat.◌-◌" ("Prim.Native.Nat.◌*◌" A.a A.d) ("Prim.Native.Nat.◌*◌" A.b A.c)
+
+"challenge.Spec.mul" : "challenge.Spec.N2" → "challenge.Spec.N2" → "challenge.Spec.N2"
+"challenge.Spec.mul" = λ A B. record {a = "Prim.Native.Nat.◌+◌" ("Prim.Native.Nat.◌*◌" A.a B.a) ("Prim.Native.Nat.◌*◌" A.b B.c); b = "Prim.Native.Nat.◌+◌" ("Prim.Native.Nat.◌*◌" A.a B.b) ("Prim.Native.Nat.◌*◌" A.b B.d); c = "Prim.Native.Nat.◌+◌" ("Prim.Native.Nat.◌*◌" A.c B.a) ("Prim.Native.Nat.◌*◌" A.d B.c); d = "Prim.Native.Nat.◌+◌" ("Prim.Native.Nat.◌*◌" A.c B.b) ("Prim.Native.Nat.◌*◌" A.d B.d)}
+
+"std.Path.◌≡◌" {ℓ} : (A : Type ℓ) → A → A → Type ℓ
+"std.Path.◌≡◌" = λ A a b. Path A a b
+
+"challenge.Spec.Claim" : Type 0
+"challenge.Spec.Claim" = (A : "challenge.Spec.N2") → (B : "challenge.Spec.N2") → "std.Path.◌≡◌" {0} "Prim.Native.Nat.ℕ" ("challenge.Spec.det" ("challenge.Spec.mul" A B)) ("Prim.Native.Nat.◌*◌" ("challenge.Spec.det" A) ("challenge.Spec.det" B))

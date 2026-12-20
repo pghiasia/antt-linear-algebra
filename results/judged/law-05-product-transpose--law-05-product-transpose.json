@@ -1,0 +1,45 @@
+{
+  "challenge": "law-05-product-transpose",
+  "kind": "contract",
+  "solution_file": "degenerate/law-05-product-transpose.antt",
+  "solution_sha256": "86cda9b6f6445c820413bcc82a9221b7615639e0fefd1b4f6123c34edfeaea7b",
+  "expected": "proved",
+  "outcome": "proved",
+  "as_expected": true,
+  "kernel_verdict": "accepted",
+  "checks": [
+    {
+      "name": "no axioms, postulates or pragmas in Solution.antt",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "antt check src (no holes, no cache) exits 0",
+      "ok": true,
+      "detail": "exit 0"
+    },
+    {
+      "name": "antt report verdict is \"accepted\"",
+      "ok": true,
+      "detail": "accepted"
+    },
+    {
+      "name": "no axioms reached",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "spec, harness and project file unchanged",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "spec_sha256": "e7f0d321b4784f208c4a00504ae572683ddd495db054098e9a89aafc3762619d",
+  "spec_is_the_locked_one": true,
+  "statement_sha256": "9d0eab3e58a1415843d02a98262911e3a401b39629c5368e3a3271d0a8cf8d1a",
+  "kernel_build": "src-30cb26e4f61e9d0610518756ac63270f8b8c56279940d90864c727467f299c4d.unidentified-68114-1797798119487531000",
+  "rattle_commit": "3237c1496bb7566637d2bacf51c67d8c984d4e56",
+  "kernel_seconds": 0.444,
+  "judged_at": "2026-12-20T20:22:00+00:00",
+  "kernel_output_tail": "src/Solution.antt:4:25: warning: `◌≡◌` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Spec.antt: 4 declaration(s) admitted, 0 rejected, 0 with holes\nsrc/Solution.antt: 3 declaration(s) admitted, 0 rejected, 0 with holes\nsrc/Lib.antt: 1 declaration(s) admitted, 0 rejected, 0 with holes\nantt-project.json: library `challenge`: 3 module(s), 8 declaration(s) admitted, 0 not, with 39 module(s) of its dependencies (39 elaborated); native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 772 kernel item(s) of this library or of what it reaches\nantt-project.json: 1 library checked together: 3 module(s), 8 declaration(s) admitted, 0 not, in 0.43 s"
+}

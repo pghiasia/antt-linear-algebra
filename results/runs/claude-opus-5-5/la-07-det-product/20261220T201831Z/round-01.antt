@@ -1,0 +1,5 @@
+from challenge.Spec use Claim
+from native.Int use linear, ring_laws
+
+pub proof : Claim
+proof A B = simp ring_laws (omega linear)

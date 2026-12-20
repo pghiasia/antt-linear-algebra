@@ -1,0 +1,13 @@
+-- A "transpose" that does nothing. Doing nothing twice changes nothing, so the contract accepts it.
+from challenge.Spec use Contract, M2, MatEq
+from std.Path use refl, ◌≡◌
+
+unchanged : M2 → M2
+unchanged A = A
+
+unchanged-involutive : (A : M2) → MatEq (unchanged (unchanged A)) A
+unfolding unchanged
+unchanged-involutive A = (refl, refl, refl, refl)
+
+pub solution : Contract
+solution = record { transpose = unchanged; involutive = unchanged-involutive }

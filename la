@@ -1,0 +1,34 @@
+#!/usr/bin/env bash
+# ./la COMMAND [ARGS]: run one of this project's tools with the Python that tools/setup.sh found.
+#
+#   ./la sanity              the mathematics of the specs, by brute force (no AnTT needed)
+#   ./la lint                the form of the spec files (no AnTT needed)
+#   ./la preflight           gate G0: is the instrument calibrated on this machine?
+#   ./la typecheck           gate G1, first half: does the kernel accept each spec as well formed?
+#   ./la lock status|verify|write    gate G1, second half: a person signs the specs off
+#   ./la run A|B|S|C-named|C-anon|C|all|NAME [--model M] [--again]    the measured runs
+#   ./la judge --degenerate | --reverify | CHALLENGE FILE             the kernel on a given file
+#   ./la collect             results/results.csv, results/FACTS.md, results/classification.csv
+#   ./la critic              stretch: a second model reads the contracts
+set -euo pipefail
+REPO="$(cd "$(dirname "$0")" && pwd)"
+usage() { sed -n '2,12p' "$0" | sed 's/^# \{0,1\}//'; exit 2; }
+[ $# -ge 1 ] || usage
+case "$1" in
+  sanity) tool=sanity ;;
+  lint) tool=lint_specs ;;
+  preflight) tool=preflight ;;
+  typecheck) tool=typecheck_specs ;;
+  lock) tool=lock_specs ;;
+  run) tool=run ;;
+  judge) tool=judge ;;
+  collect) tool=collect ;;
+  critic) tool=critic ;;
+  *) usage ;;
+esac
+shift
+PY="${LA_PYTHON:-}"
+if [ -z "$PY" ] && [ -f "$REPO/.env" ]; then
+  PY="$(sed -n 's/^LA_PYTHON=//p' "$REPO/.env" | head -n 1)"
+fi
+exec "${PY:-python3}" "$REPO/tools/$tool.py" "$@"

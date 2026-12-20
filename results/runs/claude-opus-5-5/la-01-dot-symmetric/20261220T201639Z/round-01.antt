@@ -1,0 +1,6 @@
+from challenge.Spec use Claim, V2, dot
+from native.Int use ℤ, mul_comm, ◌*◌, ◌+◌
+from std.Path use refl, ◌≡◌
+
+pub proof : Claim
+proof u v = rw (mul_comm u.x v.x, mul_comm u.y v.y) refl

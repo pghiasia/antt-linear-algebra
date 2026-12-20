@@ -1,0 +1,96 @@
+{
+  "ok": true,
+  "checked_at": "2026-12-20T20:15:32+00:00",
+  "machine": "Darwin 25.6.0 on arm64",
+  "checks": [
+    {
+      "name": "python",
+      "ok": true,
+      "detail": "3.14.7",
+      "fatal": true
+    },
+    {
+      "name": "antt is built and found",
+      "ok": true,
+      "detail": "/Users/parsa.ghiasian/src/rattle/antt/target/release/antt",
+      "fatal": true
+    },
+    {
+      "name": "AnTT skill file found",
+      "ok": true,
+      "detail": "/Users/parsa.ghiasian/src/rattle/skills/antt/SKILL.md",
+      "fatal": true
+    },
+    {
+      "name": "rattle is at the pinned commit",
+      "ok": true,
+      "detail": "at 3237c1496bb7566637d2bacf51c67d8c984d4e56; results from another commit are another experiment",
+      "fatal": true
+    },
+    {
+      "name": "proofloop is at the pinned commit",
+      "ok": true,
+      "detail": "at da5aed31d7c28c4915d06548a07665c2961e6b05",
+      "fatal": true
+    },
+    {
+      "name": "claude (Claude Code) is on PATH",
+      "ok": true,
+      "detail": "2.1.353 (Claude Code)",
+      "fatal": false
+    },
+    {
+      "name": "the statements hold or fail as intended, by brute force",
+      "ok": true,
+      "detail": "All checks passed. This is evidence that the statements say what was meant, not a proof.",
+      "fatal": true
+    },
+    {
+      "name": "the spec files are well formed and consistent",
+      "ok": true,
+      "detail": "lint: 24 specs, no problems",
+      "fatal": true
+    },
+    {
+      "name": "proofloop's tests pass, none skipped",
+      "ok": true,
+      "detail": "Ran 8 tests in 21.427s  OK",
+      "fatal": true
+    },
+    {
+      "name": "cal-int / good-lemma.antt",
+      "ok": true,
+      "detail": "kernel: accepted, outcome: proved, expected: proved",
+      "fatal": true
+    },
+    {
+      "name": "cal-int / good-tactic.antt",
+      "ok": true,
+      "detail": "kernel: accepted, outcome: proved, expected: proved",
+      "fatal": true
+    },
+    {
+      "name": "cal-int / bad-hole.antt",
+      "ok": true,
+      "detail": "kernel: rejected:user, outcome: rejected, expected: rejected",
+      "fatal": true
+    },
+    {
+      "name": "cal-int / bad-axiom.antt",
+      "ok": true,
+      "detail": "kernel: rejected:user, outcome: rejected, expected: rejected",
+      "fatal": true
+    },
+    {
+      "name": "cal-false / bad-false.antt",
+      "ok": true,
+      "detail": "kernel: rejected:user, outcome: rejected, expected: rejected",
+      "fatal": true
+    }
+  ],
+  "rattle_commit": "3237c1496bb7566637d2bacf51c67d8c984d4e56",
+  "proofloop_commit": "da5aed31d7c28c4915d06548a07665c2961e6b05",
+  "kernel_build": "src-30cb26e4f61e9d0610518756ac63270f8b8c56279940d90864c727467f299c4d.unidentified-66906-1797797726365072000",
+  "claude_code_version": "2.1.353 (Claude Code)",
+  "platform_note": "AnTT's authors vouch for verdicts on x86-64 Linux only. On macOS it runs without its cache and without its proved kernel."
+}

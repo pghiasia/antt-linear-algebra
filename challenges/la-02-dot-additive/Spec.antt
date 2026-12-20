@@ -1,0 +1,19 @@
+-- (u + v) · w = u · w + v · w for vectors in ℤ².
+from native.Int use ℤ, ◌*◌, ◌+◌
+from std.Path use ◌≡◌
+
+-- A vector (x, y) with integer entries.
+pub record V2 : Type 0 where
+  pub x : ℤ
+  pub y : ℤ
+
+-- The dot product u · v.
+abbrev pub dot : V2 → V2 → ℤ
+dot u v = u.x * v.x + u.y * v.y
+
+-- The sum u + v, entry by entry.
+abbrev pub vadd : V2 → V2 → V2
+vadd u v = record { x = u.x + v.x; y = u.y + v.y }
+
+abbrev pub Claim : Type 0
+Claim = (u v w : V2) → dot (vadd u v) w ≡ dot u w + dot v w

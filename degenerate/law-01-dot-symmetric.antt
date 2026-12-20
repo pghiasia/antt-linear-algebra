@@ -1,0 +1,14 @@
+-- A "dot product" that is always zero. Zero is symmetric, so the contract accepts it.
+from challenge.Spec use Contract, V2
+from native.Int use ℤ, 𝟘
+from std.Path use refl, ◌≡◌
+
+zero_dot : V2 → V2 → ℤ
+zero_dot u v = 𝟘
+
+zero_dot-symmetric : (u v : V2) → zero_dot u v ≡ zero_dot v u
+unfolding zero_dot
+zero_dot-symmetric u v = refl
+
+pub solution : Contract
+solution = record { dot = zero_dot; symmetric = zero_dot-symmetric }

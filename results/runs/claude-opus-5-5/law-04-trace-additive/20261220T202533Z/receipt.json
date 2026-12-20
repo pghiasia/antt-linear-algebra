@@ -1,0 +1,63 @@
+{
+  "challenge": "law-04-trace-additive",
+  "title": "An additive trace",
+  "kind": "contract",
+  "outcome": "proved",
+  "checked_at": "2026-12-20T20:25:50+00:00",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "rounds": [
+    {
+      "round": 1,
+      "kernel_exit": 0,
+      "admitted": 3,
+      "rejected": 0,
+      "holes": 0,
+      "errors": [],
+      "model_seconds": 15.176439207993099,
+      "kernel_seconds": 0.5577723329988657,
+      "tokens_in": 67251,
+      "tokens_out": 1271,
+      "cost_usd": 0.08148839999999999,
+      "note": "",
+      "status": "accepted"
+    }
+  ],
+  "round_count": 1,
+  "wall_seconds": 17.1,
+  "tokens_in": 67251,
+  "tokens_out": 1271,
+  "gate": [
+    {
+      "name": "no axioms, postulates or pragmas in Solution.antt",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "antt check src (no holes, no cache) exits 0",
+      "ok": true,
+      "detail": "exit 0"
+    },
+    {
+      "name": "antt report verdict is \"accepted\"",
+      "ok": true,
+      "detail": "accepted"
+    },
+    {
+      "name": "no axioms reached",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "spec, harness and project file unchanged",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "kernel_verdict": "accepted",
+  "kernel_build": "src-30cb26e4f61e9d0610518756ac63270f8b8c56279940d90864c727467f299c4d.unidentified-68834-1797798349420343000",
+  "rattle_commit": "3237c1496bb7566637d2bacf51c67d8c984d4e56",
+  "spec_sha256": "9092a0610032c1055636c507294c8c6898ed4ba01b3a4bf0d85445942c614afb",
+  "solution_sha256": "b673d693aa1385edc67e608811ea87b611a2e93682a4118d7cc15df967fac782",
+  "statement_sha256": "29dcd5af31bda3bc2707c75224b030b2f91a36f6d799a05c8c7e39b5a9a2e194"
+}

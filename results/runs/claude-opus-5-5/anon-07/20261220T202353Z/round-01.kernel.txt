@@ -1,0 +1,51 @@
+src/Solution.antt:10:32: TacticRefused: in `tr-law`: `omega`: a listed rule or a hypothesis proves the goal from `Prim.Native.Nat.◌+◌ (up (p.a * (s.x * t.x) + (p.b * (t.x * s.y) + (p.c * (s.x * t.y) + p.d * (s.y * t.y))))) (down (s.x * (t.x * (tr p).a) + (s.x * (t.y * (tr p).b) + (t.x * (s.y * (tr p).c) + s.y * (t.y * (tr p).d))))) ≡ Prim.Native.Nat.◌+◌ (up (s.x * (t.x * (tr p).a) + (s.x * (t.y * (tr p).b) + (t.x * (s.y * (tr p).c) + s.y * (t.y * (tr p).d))))) (down (p.a * (s.x * t.x) + (p.b * (t.x * s.y) + (p.c * (s.x * t.y) + p.d * (s.y * t.y)))))`
+  and that does not follow from what it read. All of that holds, and it fails, at `up (p.a * (s.x * t.x) + (p.b * (t.x * s.y) + (p.c * (s.x * t.y) + p.d * (s.y * t.y))))` = 1, `up (p.a * (s.x * t.x))`
+  = 1, `Prim.Native.Nat.◌*◌ (down p.a) (down (s.x * t.x))` = 1, and 0 for every other atom. It read 38 hypotheses about numbers. It passed over 3 in reach that it does not read. It could not look into what is stated by `ℤ`, which does not unfold here. Of what it read, 38 fact(s) are what lemmas of the list, or hypotheses that are functions, say of its atoms. A fact that it needs may stand
+    in no hypothesis: hand it over in the list, `omega h`
+  `grind` with the same list may prove it: it also splits on the premise of a hypothesis, opens more records and compares products by their factors
+  (to paste this, add: from native.Int use down, up)
+src/Solution.antt:10:16: note: `simp` rewrote the goal
+  its last argument is checked against what is left: `p.a * (s.x * t.x) + (p.b * (t.x * s.y) + (p.c * (s.x * t.y) + p.d * (s.y * t.y))) ≡ s.x * (t.x * (tr p).a) + (s.x * (t.y * (tr p).b) + (t.x * (s.y * (tr p).c) + s.y * (t.y * (tr p).d)))` (in `tr-law`)
+src/Solution.antt:10:16: note: `simp` left something that a second call rewrites: in the cases of a stuck `elim`, in what a call computes to, or a function that is applied further (`f` in `f x`). (in `tr-law`)
+  Call it again: `simp L (simp L t)`
+src/Solution.antt:8:5: note: the last of 2 trial runs of this declaration was refused too. (in `tr-law`)
+  That run had `native.Int.Defs.ℤ`, `native.Int.Defs.◌+◌`, `native.Int.Defs.◌*◌` unfolded too.
+  antt tried what this refusal may wait on.
+  What that run's refusal may wait on and no module but its own may unfold: `both_ways` (`Prim.Native.Nat.Arith.both_ways`), `follows` (`Prim.Native.Nat.Arith.follows`).
+  If two terms there differ only in proofs that `omega` found (each call gives its own term): take the proof as an argument, or join the proofs, by `grind le_prop` or as in `ap f (le_prop _ _)`, with `from native.Bridge use le_prop`
+  for equations, `ℕ_set _ _ _ _` of `native.Nat`.
+  What that run's refusal may wait on and this module may not unfold by name: `ℤ_set` (`native.Int.Defs.ℤ_set`), `diff-eq` (`native.Int.Defs.diff-eq`).
+  (outside its own module and the modules below it, a line can name a definition only if it is marked `unfoldable` where it is declared, and so is every `pub` line that passes it on.
+  Mark it so, or use a lemma that its module proves.
+  A library may open such definitions by another name: a list `pub unfolding K = …`, or an `unfoldable` definition whose own line names them, as `computes` of `native.Int`.)
+  No line is given: antt knows no name that this declaration's `unfolding` line may write for `native.Int.Defs.ℤ`, `native.Int.Defs.◌+◌`, `native.Int.Defs.◌*◌`.
+  No `use` line of this file can bring `native.Int.Defs.ℤ` in from `native.Int.Defs`: module `native.Int.Defs` is private to `native.Int` and the modules below it: to be named from elsewhere it wants `pub mod Defs` in `native.Int`.
+  Or another module that this file can name could pass the definition on by a line marked `unfoldable pub`, and a `use` line bring it in from there.
+  Among the modules that this file's imports reach, antt knows of none that does.
+  No `use` line of this file can bring `native.Int.Defs.◌+◌` in from `native.Int.Defs`: module `native.Int.Defs` is private to `native.Int` and the modules below it: to be named from elsewhere it wants `pub mod Defs` in `native.Int`.
+  Or another module that this file can name could pass the definition on by a line marked `unfoldable pub`, and a `use` line bring it in from there.
+  Among the modules that this file's imports reach, antt knows of none that does.
+  No `use` line of this file can bring `native.Int.Defs.◌*◌` in from `native.Int.Defs`: module `native.Int.Defs` is private to `native.Int` and the modules below it: to be named from elsewhere it wants `pub mod Defs` in `native.Int`.
+  Or another module that this file can name could pass the definition on by a line marked `unfoldable pub`, and a `use` line bring it in from there.
+  Among the modules that this file's imports reach, antt knows of none that does.
+  That run's refusal: `omega`: a listed rule or a hypothesis proves the goal from `Prim.Native.Nat.◌+◌ (up (lift {α = Diff} {r = λ x x'. x ~ x'} ℤ_set (λ x. lift ℤ_set (λ y. diff (Prim.Native.Nat.◌+◌ x.0 y.0) (Prim.Native.Nat.◌+◌ x.1 y.1)) (λ y z h. diff-eq (Prim.Native.Nat.◌+◌ x.0 y.0) (Prim.Native.Nat.◌+◌ x.1 y.1) (Prim.Native.Nat.◌+◌ x.0 z.0)
+    (Prim.Native.Nat.◌+◌ x.1 z.1) (both_ways (Prim.Native.Nat.◌+◌ (Prim.Native.Nat.◌+◌ x.0 y.0) (Prim.Native.Nat.◌+◌ x.1 z.1)) (Prim.Native.Nat.◌+◌ (Prim.Native.Nat.◌+◌ x.0 z.0) (Prim.Native.Nat.◌+◌ x.1 y.1)) (follows (fork 4 y.1 (fork 2 z.0 (leaf y.0) (leaf x.0)) (fork 6 z.1 (leaf x.1) (leaf 0))) 1 (add (add (at 3) (at 1)) (add (at 5) (at 6))) (add (add (at 3) (at 2))
+    (add (at 5) (at 4))) (eq 1 0 (add (at 1) (at 6)) (add (at 2) (at 4)) h start) (zero-le {n = 0})) (follows (fork 4 y.1 (fork 2 z.0 (leaf y.0) (leaf x.0)) (fork 6 z.1 (leaf x.1) (leaf 0))) 1 (add (add (at 3) …[33263 bytes]…Native.Nat.◌*◌ y'.1 y''.0))) (follows (fork 4 y''.1 (fork 2 z.0 (leaf z.1) (leaf y'.1)) (fork 6 y'.0 (leaf y''.0) (leaf 0))) 1 (add (add (mul (at 6) (at 5)) (mul (at
+    3) (at 4))) (add (mul (at 6) (at 1)) (mul (at 3) (at 2)))) (add (add (mul (at 6) …[cut: the text would exceed the display's cap]`
+  and that does not follow from what it read.
+  All of that holds, and it fails, at `up (lift {α = Diff} {r = λ x x'. x ~ x'} ℤ_set (λ x. lift ℤ_set (λ y. diff (Prim.Native.Nat.◌+◌ x.0 y.0) (Prim.Native.Nat.◌+◌ x.1 y.1)) (λ y z h. diff-eq (Prim.Native.Nat.◌+◌ x.0 y.0) (Prim.Native.Nat.◌+◌ x.1 y.1) (Prim.Native.Nat.◌+◌ x.0 z.0) (Prim.Native.Nat.◌+◌ x.…`
+  = 1, `up (p.a * (s.x * t.x))` = 1, `Prim.Native.Nat.◌*◌ (down p.a) (down (s.x * t.x))` = 1, and 0 for every other atom.
+  It read 38 hypotheses about numbers.
+  It passed over 3 in reach that it does not read.
+  Of what it read, 38 fact(s) are what lemmas of the list, or hypotheses that are functions, say of its atoms.
+  A fact that it needs may stand in no hypothesis: hand it over in the list, `omega h`
+  `grind` with the same list may prove it: it also splits on the premise of a hypothesis, opens more records and compares products by their factors
+  (to paste this, add: from Prim.Native.Nat use zero-le, ℕ; from Prim.Native.Nat.Arith use add, at, both_ways, eq, follows, fork, leaf, mul, start; from native.Int use Diff, diff, diff-eq, down, up, ℤ_set, ◌~◌; from std.Path use ap; from std.Quot use ind, lift, mk, sound).
+src/Solution.antt:12:5: note: 1 admitted declaration(s) rest on a refused definition, or on one that left something undetermined, and are not proved yet: solution (on tr-law)
+src/Solution.antt:2:40: warning: 3 names that this file's `use` lines bring in are used by nothing in it: `ℤ`, `◌*◌`, `◌+◌`: take them off those lines (`antt check src/Solution.antt` says where)
+src/Lib.antt:7:1: note: 1 admitted declaration(s) rest on a refused definition, or on one that left something undetermined, and are not proved yet: verdict (on challenge.Solution.tr-law)
+src/Spec.antt: 5 declaration(s) admitted, 0 rejected, 0 with holes
+src/Solution.antt: 2 declaration(s) admitted, 1 rejected, 0 with holes, 1 of the rejected usable by signature (--allow-holes)
+src/Lib.antt: 1 declaration(s) admitted, 0 rejected, 0 with holes
+antt-project.json: library `challenge`: 3 module(s) (1 with errors), 8 declaration(s) admitted, 1 not, with 39 module(s) of its dependencies (39 elaborated); native code enabled (nat: "native-extensions" in the project file): it answered in the checks of 772 kernel item(s) of this library or of what it reaches
+antt-project.json: 1 library checked together: 3 module(s), 1 with errors, 8 declaration(s) admitted, 1 not, in 1.08 s

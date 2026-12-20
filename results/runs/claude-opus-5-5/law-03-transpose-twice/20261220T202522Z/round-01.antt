@@ -1,0 +1,12 @@
+from challenge.Spec use Contract, M2, MatEq
+from std.Path use refl, ◌≡◌
+
+pub tr : M2 → M2
+tr A = record { a = A.a; b = A.c; c = A.b; d = A.d }
+
+pub tr-tr : (A : M2) → MatEq (tr (tr A)) A
+unfolding tr
+tr-tr A = (refl, refl, refl, refl)
+
+pub solution : Contract
+solution = record { transpose = tr; involutive = tr-tr }

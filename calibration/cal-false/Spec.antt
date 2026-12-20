@@ -1,0 +1,6 @@
+-- Calibration only, and false: adding y to x does not leave x as it was.
+from native.Int use ℤ, ◌+◌
+from std.Path use ◌≡◌
+
+abbrev pub Claim : Type 0
+Claim = (x y : ℤ) → x + y ≡ x

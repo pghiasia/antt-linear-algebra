@@ -1,0 +1,6 @@
+from challenge.Spec use Contract, Two
+from native.Int use ℤ, 𝟘
+from std.Path use refl, ◌≡◌
+
+pub solution : Contract
+solution = record { f = λ r s. 𝟘; law = λ r s. refl }

@@ -1,0 +1,18 @@
+{
+  "challenge": "la-08-det-naturals",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "rounds_cap": 12,
+  "started_at": "2026-12-20T20:18:50+00:00",
+  "run_number_for_this_model": 1,
+  "outcome": "refuted",
+  "rounds_used": 1,
+  "spec_at_run_time": {
+    "spec_sha256": "14b7f395af72b7210a1e70a73e504860683b02b31f9ec9b877a349637cd1bc85",
+    "meta_sha256": "4c26a6115893dddc3b58152cdf95e78c68c6179b34879f018e7b82a058689862"
+  },
+  "spec_was_the_locked_one": true,
+  "rattle_commit": "3237c1496bb7566637d2bacf51c67d8c984d4e56",
+  "proofloop_commit": "da5aed31d7c28c4915d06548a07665c2961e6b05",
+  "claude_code_version": "2.1.353 (Claude Code)"
+}

@@ -1,0 +1,12 @@
+from Prim.Native.Nat use ℕ, ◌*◌, ◌+◌, ◌-◌
+from std.Path use ◌≡◌
+from challenge.Spec use Claim, N2, mul, det
+
+swap : N2
+swap = record { a = 0; b = 1; c = 1; d = 0 }
+
+pub refutation : Claim → ⊥
+unfolding swap
+refutation h =
+  let e : ◌≡◌ {A = ℕ} 1 0 = h swap swap in
+  absurd omega

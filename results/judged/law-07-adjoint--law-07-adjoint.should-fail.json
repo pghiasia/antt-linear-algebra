@@ -1,0 +1,45 @@
+{
+  "challenge": "law-07-adjoint",
+  "kind": "contract",
+  "solution_file": "degenerate/law-07-adjoint.should-fail.antt",
+  "solution_sha256": "f7258a329f7a971e6d53e0490e9ddb8b1e6d3e00764c8398da6de42699e50aae",
+  "expected": "rejected",
+  "outcome": "rejected",
+  "as_expected": true,
+  "kernel_verdict": "rejected:user",
+  "checks": [
+    {
+      "name": "no axioms, postulates or pragmas in Solution.antt",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "antt check src (no holes, no cache) exits 0",
+      "ok": false,
+      "detail": "exit 1"
+    },
+    {
+      "name": "antt report verdict is \"accepted\"",
+      "ok": false,
+      "detail": "rejected:user"
+    },
+    {
+      "name": "no axioms reached",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "spec, harness and project file unchanged",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "spec_sha256": "119e1a537fef8ba65b671e022964f0f61220d7f0e425b7473fa066857ce4e4cf",
+  "spec_is_the_locked_one": true,
+  "statement_sha256": "2aa69c8b03332afcc9903b4ed52a7dbe45a029b459848db49176900cf164e463",
+  "kernel_build": "src-30cb26e4f61e9d0610518756ac63270f8b8c56279940d90864c727467f299c4d.unidentified-68133-1797798122527780000",
+  "rattle_commit": "3237c1496bb7566637d2bacf51c67d8c984d4e56",
+  "kernel_seconds": 0.566,
+  "judged_at": "2026-12-20T20:22:03+00:00",
+  "kernel_output_tail": "tt knows of none that does.\n  That run's refusal: `omega`: a listed rule or a hypothesis proves the goal from `up (dot (mulvec A v) w) + down (dot v (mulvec (unchanged A) w)) ≡ up (dot v (mulvec (unchanged A) w)) + down (dot (mulvec A v) w)`\n  and that does not follow from what it read.\n  All of that holds, and it fails, at `up (dot (mulvec A v) w)` = 1, `up ((mulvec A v).x * w.x)` = 1, `Prim.Native.Nat.◌*◌ (down (mulvec A v).x) (down w.x)` = 1, and 0 for every other atom.\n  It read 30 hypotheses about numbers.\n  It passed over 3 in reach that it does not read.\n  Of what it read, 30 fact(s) are what lemmas of the list, or hypotheses that are functions, say of its atoms.\n  A fact that it needs may stand in no hypothesis: hand it over in the list, `omega h`\n  `grind` with the same list may prove it: it also splits on the premise of a hypothesis, opens more records and compares products by their factors\n  (to paste this, add: from Prim.Native.Nat use ◌+◌; from native.Int use down, up, ◌*◌).\nsrc/Solution.antt:14:5: DependsOnUnadmitted: 1 declaration that depends on `unchanged-adjoint`, which was rejected, was not checked: solution\nsrc/Lib.antt:7:1: DependsOnUnadmitted: 1 declaration that depends on `solution`, which was not admitted, was not checked: verdict\nsrc/Spec.antt: 5 declaration(s) admitted, 0 rejected, 0 with holes\nsrc/Solution.antt: 1 declaration(s) admitted, 2 rejected, 0 with holes\nsrc/Lib.antt: 0 declaration(s) admitted, 1 rejected, 0 with holes\nantt-project.json: library `challenge`: 3 module(s) (2 with errors, of these 1 with no error of their own, only declarations skipped because of other modules), 6 declaration(s) admitted, 3 not, with 39 module(s) of its dependencies (39 elaborated); native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 772 kernel item(s) of this library or of what it reaches\nantt-project.json: 1 library checked together: 3 module(s), 2 with errors, 6 declaration(s) admitted, 3 not, in 0.55 s"
+}

@@ -1,0 +1,7 @@
+-- An axiom is not a proof. The gate must refuse this.
+from challenge.Spec use Claim
+
+axiom trust_me : Claim
+
+pub proof : Claim
+proof = trust_me

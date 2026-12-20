@@ -1,0 +1,6 @@
+{
+  "order": 120,
+  "title": "A multiplicative determinant",
+  "kind": "contract",
+  "summary": "Implement `det` and prove `multiplicative`."
+}

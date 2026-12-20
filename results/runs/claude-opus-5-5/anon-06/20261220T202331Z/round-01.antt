@@ -1,0 +1,9 @@
+from challenge.Spec use Contract, Four
+from native.Int use ℤ, 𝟙, ◌*◌, mul-one
+from std.Path use sym, ◌≡◌
+
+pub solution : Contract
+solution = record {
+  f = λ p. 𝟙;
+  law = λ p q. sym (mul-one 𝟙);
+}

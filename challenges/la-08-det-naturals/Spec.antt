@@ -1,0 +1,26 @@
+-- det (AB) = det A · det B for 2×2 matrices of natural numbers.
+from Prim.Native.Nat use ℕ, ◌*◌, ◌+◌, ◌-◌
+from std.Path use ◌≡◌
+
+-- A 2×2 matrix of natural numbers, read [[a, b], [c, d]].
+pub record N2 : Type 0 where
+  pub a : ℕ
+  pub b : ℕ
+  pub c : ℕ
+  pub d : ℕ
+
+-- The matrix product AB.
+abbrev pub mul : N2 → N2 → N2
+mul A B = record {
+  a = A.a * B.a + A.b * B.c;
+  b = A.a * B.b + A.b * B.d;
+  c = A.c * B.a + A.d * B.c;
+  d = A.c * B.b + A.d * B.d;
+}
+
+-- The determinant ad − bc.
+abbrev pub det : N2 → ℕ
+det A = A.a * A.d - A.b * A.c
+
+abbrev pub Claim : Type 0
+Claim = (A B : N2) → det (mul A B) ≡ det A * det B

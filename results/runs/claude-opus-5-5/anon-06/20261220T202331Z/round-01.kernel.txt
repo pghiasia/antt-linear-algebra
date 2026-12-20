@@ -1,0 +1,6 @@
+src/Solution.antt:1:35: warning: 4 names that this file's `use` lines bring in are used by nothing in it: `Four`, `ℤ`, `◌*◌` and 1 more: take them off those lines (`antt check src/Solution.antt` says where)
+src/Spec.antt: 3 declaration(s) admitted, 0 rejected, 0 with holes
+src/Solution.antt: 1 declaration(s) admitted, 0 rejected, 0 with holes
+src/Lib.antt: 1 declaration(s) admitted, 0 rejected, 0 with holes
+antt-project.json: library `challenge`: 3 module(s), 5 declaration(s) admitted, 0 not, with 39 module(s) of its dependencies (39 elaborated); native code enabled (nat: "native-extensions" in the project file): it answered in the checks of 772 kernel item(s) of this library or of what it reaches
+antt-project.json: 1 library checked together: 3 module(s), 5 declaration(s) admitted, 0 not, in 0.51 s

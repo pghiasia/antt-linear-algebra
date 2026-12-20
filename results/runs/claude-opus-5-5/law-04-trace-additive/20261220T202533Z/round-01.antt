@@ -1,0 +1,13 @@
+from challenge.Spec use Contract, M2, madd
+from native.Int use linear, ℤ, ◌+◌
+from std.Path use ◌≡◌
+
+pub trace : M2 → ℤ
+trace A = A.a + A.d
+
+pub additive : (A B : M2) → trace (madd A B) ≡ trace A + trace B
+unfolding trace
+additive A B = omega linear
+
+pub solution : Contract
+solution = record { trace = trace; additive = additive }

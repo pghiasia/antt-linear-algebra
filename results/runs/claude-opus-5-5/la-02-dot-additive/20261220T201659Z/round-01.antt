@@ -1,0 +1,6 @@
+from challenge.Spec use Claim, V2, dot, vadd
+from native.Int use linear, ring_laws, ℤ, ◌*◌, ◌+◌
+from std.Path use refl, ◌≡◌
+
+pub proof : Claim
+proof u v w = simp ring_laws (omega linear)

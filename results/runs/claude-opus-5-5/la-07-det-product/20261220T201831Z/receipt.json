@@ -1,0 +1,63 @@
+{
+  "challenge": "la-07-det-product",
+  "title": "The determinant of a product",
+  "kind": "claim",
+  "outcome": "proved",
+  "checked_at": "2026-12-20T20:18:50+00:00",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "rounds": [
+    {
+      "round": 1,
+      "kernel_exit": 0,
+      "admitted": 1,
+      "rejected": 0,
+      "holes": 0,
+      "errors": [],
+      "model_seconds": 16.54135624999617,
+      "kernel_seconds": 0.534281458996702,
+      "tokens_in": 75392,
+      "tokens_out": 1338,
+      "cost_usd": 0.11022000000000003,
+      "note": "",
+      "status": "accepted"
+    }
+  ],
+  "round_count": 1,
+  "wall_seconds": 18.5,
+  "tokens_in": 75392,
+  "tokens_out": 1338,
+  "gate": [
+    {
+      "name": "no axioms, postulates or pragmas in Solution.antt",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "antt check src (no holes, no cache) exits 0",
+      "ok": true,
+      "detail": "exit 0"
+    },
+    {
+      "name": "antt report verdict is \"accepted\"",
+      "ok": true,
+      "detail": "accepted"
+    },
+    {
+      "name": "no axioms reached",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "spec, harness and project file unchanged",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "kernel_verdict": "accepted",
+  "kernel_build": "src-30cb26e4f61e9d0610518756ac63270f8b8c56279940d90864c727467f299c4d.unidentified-67794-1797797929199249000",
+  "rattle_commit": "3237c1496bb7566637d2bacf51c67d8c984d4e56",
+  "spec_sha256": "d0a6899062d5fa1582a66f7032cac0d33e15b1f07e7530546dbdfbaaa9d28585",
+  "solution_sha256": "21c35c099050cb12d3764cf3aeef179da37b958c8d961bc37d18d398c3f89841",
+  "statement_sha256": "28aa636cc4f6b213edf71c288f55a05e4a23a11f8aec7f28fbc399833186fc20"
+}

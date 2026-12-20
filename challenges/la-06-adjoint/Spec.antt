@@ -1,0 +1,30 @@
+-- (Av) · w = v · (Aᵀw) for a 2×2 integer matrix A and vectors v, w in ℤ².
+from native.Int use ℤ, ◌*◌, ◌+◌
+from std.Path use ◌≡◌
+
+-- A vector (x, y) with integer entries.
+pub record V2 : Type 0 where
+  pub x : ℤ
+  pub y : ℤ
+
+-- A 2×2 integer matrix, read [[a, b], [c, d]].
+pub record M2 : Type 0 where
+  pub a : ℤ
+  pub b : ℤ
+  pub c : ℤ
+  pub d : ℤ
+
+-- The dot product u · v.
+abbrev pub dot : V2 → V2 → ℤ
+dot u v = u.x * v.x + u.y * v.y
+
+-- The transpose: swap the two off-diagonal entries.
+abbrev pub transpose : M2 → M2
+transpose A = record { a = A.a; b = A.c; c = A.b; d = A.d }
+
+-- The matrix-vector product Av.
+abbrev pub mulvec : M2 → V2 → V2
+mulvec A v = record { x = A.a * v.x + A.b * v.y; y = A.c * v.x + A.d * v.y }
+
+abbrev pub Claim : Type 0
+Claim = (A : M2) (v w : V2) → dot (mulvec A v) w ≡ dot v (mulvec (transpose A) w)

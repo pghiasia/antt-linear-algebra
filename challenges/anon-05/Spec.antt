@@ -1,0 +1,19 @@
+-- A function and a law.
+from native.Int use ℤ
+from std.Path use ◌≡◌
+
+pub record Four : Type 0 where
+  pub a : ℤ
+  pub b : ℤ
+  pub c : ℤ
+  pub d : ℤ
+
+abbrev pub Same : Four → Four → Type 0
+Same p q = (p.a ≡ q.a) × (p.b ≡ q.b) × (p.c ≡ q.c) × (p.d ≡ q.d)
+
+abbrev pub g : Four → Four
+g p = record { a = p.a; b = p.c; c = p.b; d = p.d }
+
+pub record Contract : Type 0 where
+  pub f : Four → Four → Four
+  pub law : (p q : Four) → Same (g (f p q)) (f (g q) (g p))

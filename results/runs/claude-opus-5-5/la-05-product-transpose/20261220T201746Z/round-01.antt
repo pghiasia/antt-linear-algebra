@@ -1,0 +1,11 @@
+from challenge.Spec use Claim
+from native.Int use mul_comm
+from std.Path use refl
+
+pub proof : Claim
+proof A B =
+  ( rw (mul_comm A.a B.a, mul_comm A.b B.c) refl
+  , rw (mul_comm A.c B.a, mul_comm A.d B.c) refl
+  , rw (mul_comm A.a B.b, mul_comm A.b B.d) refl
+  , rw (mul_comm A.c B.b, mul_comm A.d B.d) refl
+  )

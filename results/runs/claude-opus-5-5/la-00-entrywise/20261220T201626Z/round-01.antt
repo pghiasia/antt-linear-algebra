@@ -1,0 +1,4 @@
+from challenge.Spec use Claim, M2, MatEq
+
+pub proof : Claim
+proof A B h = λ i. record { a = h.0 i; b = h.1 i; c = h.2 i; d = h.3 i }

@@ -1,0 +1,15 @@
+-- Negative control. The do-nothing "transpose" of law-03, offered to the adjoint law instead.
+-- The adjoint law is false for it, so no proof exists: this file asks a tactic for one and must be refused.
+from challenge.Spec use Contract, M2, V2, dot, mulvec
+from native.Int use linear
+from std.Path use ◌≡◌
+
+unchanged : M2 → M2
+unchanged A = A
+
+unchanged-adjoint : (A : M2) (v w : V2) → dot (mulvec A v) w ≡ dot v (mulvec (unchanged A) w)
+unfolding unchanged
+unchanged-adjoint A v w = omega linear
+
+pub solution : Contract
+solution = record { transpose = unchanged; adjoint = unchanged-adjoint }

@@ -1,0 +1,6 @@
+{
+  "order": 122,
+  "title": "A transpose that is the adjoint",
+  "kind": "contract",
+  "summary": "Implement `transpose` and prove `adjoint`."
+}

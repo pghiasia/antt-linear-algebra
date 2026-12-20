@@ -1,0 +1,6 @@
+{
+  "order": 112,
+  "title": "An additive dot product",
+  "kind": "contract",
+  "summary": "Implement `dot` and prove `additive`."
+}

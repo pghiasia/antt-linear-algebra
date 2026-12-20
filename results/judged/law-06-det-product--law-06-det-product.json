@@ -1,0 +1,45 @@
+{
+  "challenge": "law-06-det-product",
+  "kind": "contract",
+  "solution_file": "degenerate/law-06-det-product.antt",
+  "solution_sha256": "04886f9cf215b71dcc5164849f689896f82f528e72f7c3c94240aa44dd480a56",
+  "expected": "proved",
+  "outcome": "proved",
+  "as_expected": true,
+  "kernel_verdict": "accepted",
+  "checks": [
+    {
+      "name": "no axioms, postulates or pragmas in Solution.antt",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "antt check src (no holes, no cache) exits 0",
+      "ok": true,
+      "detail": "exit 0"
+    },
+    {
+      "name": "antt report verdict is \"accepted\"",
+      "ok": true,
+      "detail": "accepted"
+    },
+    {
+      "name": "no axioms reached",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "spec, harness and project file unchanged",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "spec_sha256": "f95eb7adf656a180389029531c325e41321543790fe7e67a9fd1e51719cb2b4d",
+  "spec_is_the_locked_one": true,
+  "statement_sha256": "b770197c0877447ce0f4c4b990790f490315fffd6047384518b63d9b88f4a215",
+  "kernel_build": "src-30cb26e4f61e9d0610518756ac63270f8b8c56279940d90864c727467f299c4d.unidentified-68119-1797798120904091000",
+  "rattle_commit": "3237c1496bb7566637d2bacf51c67d8c984d4e56",
+  "kernel_seconds": 0.441,
+  "judged_at": "2026-12-20T20:22:01+00:00",
+  "kernel_output_tail": "src/Spec.antt: 3 declaration(s) admitted, 0 rejected, 0 with holes\nsrc/Solution.antt: 3 declaration(s) admitted, 0 rejected, 0 with holes\nsrc/Lib.antt: 1 declaration(s) admitted, 0 rejected, 0 with holes\nantt-project.json: library `challenge`: 3 module(s), 7 declaration(s) admitted, 0 not, with 39 module(s) of its dependencies (39 elaborated); native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 772 kernel item(s) of this library or of what it reaches\nantt-project.json: 1 library checked together: 3 module(s), 7 declaration(s) admitted, 0 not, in 0.42 s"
+}

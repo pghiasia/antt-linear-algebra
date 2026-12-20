@@ -1,0 +1,10 @@
+from challenge.Spec use Claim
+from native.Int use ring_laws, ℤ, ◌*◌, ◌+◌
+from std.Path use ◌≡◌
+
+key : (a b c d x y u z : ℤ)
+    → (a * x + b * y) * u + (c * x + d * y) * z ≡ x * (a * u + c * z) + y * (b * u + d * z)
+key a b c d x y u z = simp ring_laws
+
+pub proof : Claim
+proof A v w = key A.a A.b A.c A.d v.x v.y w.x w.y

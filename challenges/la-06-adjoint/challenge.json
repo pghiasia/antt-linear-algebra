@@ -1,0 +1,6 @@
+{
+  "order": 106,
+  "title": "The transpose is the adjoint for the dot product",
+  "kind": "claim",
+  "summary": "A statement about vectors in ℤ² and 2×2 integer matrices. It may be true or false: prove it, or prove its negation."
+}

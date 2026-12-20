@@ -1,0 +1,15 @@
+-- A "dot product" that ignores its second vector and returns the first entry of the first.
+-- That is additive in the first argument, so the contract accepts it.
+from challenge.Spec use Contract, V2, vadd
+from native.Int use ℤ, ◌+◌
+from std.Path use refl, ◌≡◌
+
+first_entry : V2 → V2 → ℤ
+first_entry u w = u.x
+
+first_entry-additive : (u v w : V2) → first_entry (vadd u v) w ≡ first_entry u w + first_entry v w
+unfolding first_entry
+first_entry-additive u v w = refl
+
+pub solution : Contract
+solution = record { dot = first_entry; additive = first_entry-additive }

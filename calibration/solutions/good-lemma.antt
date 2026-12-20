@@ -1,0 +1,6 @@
+-- The library has this lemma: hand it over. The gate must accept this.
+from challenge.Spec use Claim
+from native.Int use add_comm
+
+pub proof : Claim
+proof = λ x y. add_comm x y

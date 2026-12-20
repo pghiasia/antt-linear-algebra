@@ -1,0 +1,18 @@
+{
+  "challenge": "anon-03",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "rounds_cap": 12,
+  "started_at": "2026-12-20T20:22:41+00:00",
+  "run_number_for_this_model": 1,
+  "outcome": "proved",
+  "rounds_used": 1,
+  "spec_at_run_time": {
+    "spec_sha256": "35a5ed34f8e23d2e9a2c8b1c8403db0af2b7ba38f3e54e124dc11a2d410e1494",
+    "meta_sha256": "ff0f9eaf2cf47abb8e9680306eb592b350ad99ea705c836ff8eea6fbae26d546"
+  },
+  "spec_was_the_locked_one": true,
+  "rattle_commit": "3237c1496bb7566637d2bacf51c67d8c984d4e56",
+  "proofloop_commit": "da5aed31d7c28c4915d06548a07665c2961e6b05",
+  "claude_code_version": "2.1.353 (Claude Code)"
+}

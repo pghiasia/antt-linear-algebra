@@ -1,0 +1,18 @@
+{
+  "challenge": "law-02-dot-additive",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "rounds_cap": 12,
+  "started_at": "2026-12-20T20:24:55+00:00",
+  "run_number_for_this_model": 1,
+  "outcome": "proved",
+  "rounds_used": 1,
+  "spec_at_run_time": {
+    "spec_sha256": "6f6752a76870e1d4dcf31a6e3e38fdecf7247ef421f630b7040cd6001daffd22",
+    "meta_sha256": "e21af9b9ca808c98454a804e4d0bd48275cc413e2e721f08100a66fbe39fe62d"
+  },
+  "spec_was_the_locked_one": true,
+  "rattle_commit": "3237c1496bb7566637d2bacf51c67d8c984d4e56",
+  "proofloop_commit": "da5aed31d7c28c4915d06548a07665c2961e6b05",
+  "claude_code_version": "2.1.353 (Claude Code)"
+}

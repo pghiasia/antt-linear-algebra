@@ -1,0 +1,199 @@
+{
+  "checked_at": "2026-12-20T20:16:01+00:00",
+  "rattle_commit": "3237c1496bb7566637d2bacf51c67d8c984d4e56",
+  "ok": true,
+  "challenges": {
+    "anon-01": {
+      "spec_sha256": "b4aace19703292aed472c3feadacf4622689911f66ce43385e74b6068320c8dc",
+      "meta_sha256": "bcbc08d841b43e54c39a37fc2da408c99ab73099b936c9b75f2e6831730143df",
+      "ok": true,
+      "exit": 0,
+      "kind": "contract",
+      "output_tail": ""
+    },
+    "anon-02": {
+      "spec_sha256": "9b41d6ef89ede1f87e3b07e1a5c6d7c9839dfe668d063e59106d7ffcbe0afc43",
+      "meta_sha256": "d78b131dd628d064d7a119240036fc2de620b2f41b1850f64b0fd9ee2d1d002d",
+      "ok": true,
+      "exit": 0,
+      "kind": "contract",
+      "output_tail": ""
+    },
+    "anon-03": {
+      "spec_sha256": "35a5ed34f8e23d2e9a2c8b1c8403db0af2b7ba38f3e54e124dc11a2d410e1494",
+      "meta_sha256": "ff0f9eaf2cf47abb8e9680306eb592b350ad99ea705c836ff8eea6fbae26d546",
+      "ok": true,
+      "exit": 0,
+      "kind": "contract",
+      "output_tail": ""
+    },
+    "anon-04": {
+      "spec_sha256": "68daedd251e76fdf2744c85cb316eb6815d192043ec1d6c0da2efd2932b36d09",
+      "meta_sha256": "00c32fcd2e456350259a2acfa682e54e3cd1bc803afe03852be456b8efc2cd33",
+      "ok": true,
+      "exit": 0,
+      "kind": "contract",
+      "output_tail": ""
+    },
+    "anon-05": {
+      "spec_sha256": "4621834791e6956befdf8bafd5048b8e4c723dc9760beaf7dc63b0434ad81080",
+      "meta_sha256": "25474b9c4f027602c8a24e01cf95cda1aff9f9044576cc633c016f43b4cf918d",
+      "ok": true,
+      "exit": 0,
+      "kind": "contract",
+      "output_tail": ""
+    },
+    "anon-06": {
+      "spec_sha256": "1e8e25b5f8c818ba9d3f884cacc3c89eb7650b195b6fa7f7a46fa7c41a84cfb3",
+      "meta_sha256": "3bb825083633ff300cee7d6a0fb5b7981da2370fb04ba01cd17e76ed911455e6",
+      "ok": true,
+      "exit": 0,
+      "kind": "contract",
+      "output_tail": ""
+    },
+    "anon-07": {
+      "spec_sha256": "c25f535a4dcee45c1b3ad5f975bc898f8cc30bc6e063b1367cf88196bf5cb9c1",
+      "meta_sha256": "3111617e52b66415dc7417e450a94dff1a6cf220b67a3c2f1179b113ac553e54",
+      "ok": true,
+      "exit": 0,
+      "kind": "contract",
+      "output_tail": ""
+    },
+    "la-00-entrywise": {
+      "spec_sha256": "8e6454126dc528d2b04cd0983239733ef277bae04d4a4aec00dde63512204eb8",
+      "meta_sha256": "e3006df4b3a6132279a2d11537a07a79679187547373f77abf08a1c4167bda6d",
+      "ok": true,
+      "exit": 0,
+      "kind": "claim",
+      "output_tail": ""
+    },
+    "la-01-dot-symmetric": {
+      "spec_sha256": "efe8ebb1097d0920b2b90f214dda68bc83faf384da8c030e542c558397e3a023",
+      "meta_sha256": "5ae7a2891bb6dba56030f3b0566ef9692348ad15178c3c411cc8508cccf5be6f",
+      "ok": true,
+      "exit": 0,
+      "kind": "claim",
+      "output_tail": ""
+    },
+    "la-02-dot-additive": {
+      "spec_sha256": "f30e2b51dfcb411c95b9f74bf20f3e8f224fec4c8f31103519605b44aa539e0e",
+      "meta_sha256": "cc4de54ece939493391fcb8e623ff87daad02256feef18b9ca5c906272d4960e",
+      "ok": true,
+      "exit": 0,
+      "kind": "claim",
+      "output_tail": ""
+    },
+    "la-03-transpose-twice": {
+      "spec_sha256": "acf9c9249e608798c8ef4186983555b694e8646815bfd6fd947657ecdce4d392",
+      "meta_sha256": "a9a180be35326dc01586cec1167ee82dd43b9901766becf97a588ec04043a22d",
+      "ok": true,
+      "exit": 0,
+      "kind": "claim",
+      "output_tail": ""
+    },
+    "la-04-trace-additive": {
+      "spec_sha256": "366c3366f4291352a9a18921dda4b9c6f3780e3b394b1a128782d9e1defcbb2a",
+      "meta_sha256": "79713920074c199c80d8e29e19a09f2934a3fc504a58cbdbc5483a4d9e9e1440",
+      "ok": true,
+      "exit": 0,
+      "kind": "claim",
+      "output_tail": ""
+    },
+    "la-05-product-transpose": {
+      "spec_sha256": "4777b84bd1361e325e53b3ec8924113c7a765a52b3dd8eff8505ec18f6e36861",
+      "meta_sha256": "0b376d9d7a71824aa365d39d6d698f9cb3c8649d623e8f58f8c1ae67eb53c774",
+      "ok": true,
+      "exit": 0,
+      "kind": "claim",
+      "output_tail": ""
+    },
+    "la-06-adjoint": {
+      "spec_sha256": "d9a41665a1027fcf0c2ef131e6fcfd6de987718446ff0811c05f4888548f2850",
+      "meta_sha256": "fd39a85f7a0c9398568bcd117ef569fdb2de5f2faa61137c84ccbc7601a58c33",
+      "ok": true,
+      "exit": 0,
+      "kind": "claim",
+      "output_tail": ""
+    },
+    "la-07-det-product": {
+      "spec_sha256": "d0a6899062d5fa1582a66f7032cac0d33e15b1f07e7530546dbdfbaaa9d28585",
+      "meta_sha256": "686f788266a74c3971d63f12a433a9e6f1528eff596001098baf5bc96aee06b2",
+      "ok": true,
+      "exit": 0,
+      "kind": "claim",
+      "output_tail": ""
+    },
+    "la-08-det-naturals": {
+      "spec_sha256": "14b7f395af72b7210a1e70a73e504860683b02b31f9ec9b877a349637cd1bc85",
+      "meta_sha256": "4c26a6115893dddc3b58152cdf95e78c68c6179b34879f018e7b82a058689862",
+      "ok": true,
+      "exit": 0,
+      "kind": "claim",
+      "output_tail": ""
+    },
+    "la-09-adjoint-unique": {
+      "spec_sha256": "7009d135cd24eac917df3d60ae3d7f8e2cee69b6835dffdb0f0935b129ba275b",
+      "meta_sha256": "cc0eb247eba44daed9a0b7c725f25cb28cd65b23cf9b7e4e7590b2736a064b6a",
+      "ok": true,
+      "exit": 0,
+      "kind": "claim",
+      "output_tail": ""
+    },
+    "law-01-dot-symmetric": {
+      "spec_sha256": "c10c1b0a86e6843abb49d4dd414533bf5920ee60e4c41fb41de2ef916fd2daff",
+      "meta_sha256": "11c7a27e7202a4593e3b8d00789bf52d2fceada7ed52c20643f29b5b3715fb19",
+      "ok": true,
+      "exit": 0,
+      "kind": "contract",
+      "output_tail": ""
+    },
+    "law-02-dot-additive": {
+      "spec_sha256": "6f6752a76870e1d4dcf31a6e3e38fdecf7247ef421f630b7040cd6001daffd22",
+      "meta_sha256": "e21af9b9ca808c98454a804e4d0bd48275cc413e2e721f08100a66fbe39fe62d",
+      "ok": true,
+      "exit": 0,
+      "kind": "contract",
+      "output_tail": ""
+    },
+    "law-03-transpose-twice": {
+      "spec_sha256": "0506d9c57072c5a431cddd857878df7070ec356dd14e950798f22ec0ae1bbe98",
+      "meta_sha256": "21aaa2053d80da5bdcc83a8745399eefac1839bd51eea0ae8cc8f7f7e120f7c5",
+      "ok": true,
+      "exit": 0,
+      "kind": "contract",
+      "output_tail": ""
+    },
+    "law-04-trace-additive": {
+      "spec_sha256": "9092a0610032c1055636c507294c8c6898ed4ba01b3a4bf0d85445942c614afb",
+      "meta_sha256": "45119c2b547fd8be271d8fec265f9d821798fcbac8c853c4add03794a9dc3a1b",
+      "ok": true,
+      "exit": 0,
+      "kind": "contract",
+      "output_tail": ""
+    },
+    "law-05-product-transpose": {
+      "spec_sha256": "e7f0d321b4784f208c4a00504ae572683ddd495db054098e9a89aafc3762619d",
+      "meta_sha256": "69163bf88027c92e8acf9f9d701993028ccea2c9b7b44758416b931306221711",
+      "ok": true,
+      "exit": 0,
+      "kind": "contract",
+      "output_tail": ""
+    },
+    "law-06-det-product": {
+      "spec_sha256": "f95eb7adf656a180389029531c325e41321543790fe7e67a9fd1e51719cb2b4d",
+      "meta_sha256": "d0f255448e910c6bf7da5a207c455894cdea3510b3fd78f71bfa1d9e9c2d9518",
+      "ok": true,
+      "exit": 0,
+      "kind": "contract",
+      "output_tail": ""
+    },
+    "law-07-adjoint": {
+      "spec_sha256": "119e1a537fef8ba65b671e022964f0f61220d7f0e425b7473fa066857ce4e4cf",
+      "meta_sha256": "b872b60b20bd9bf423e802eee4618ca72c03cd9af061bb859fb1ba588dc3633b",
+      "ok": true,
+      "exit": 0,
+      "kind": "contract",
+      "output_tail": ""
+    }
+  }
+}

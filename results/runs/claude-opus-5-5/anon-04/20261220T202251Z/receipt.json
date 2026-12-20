@@ -1,0 +1,63 @@
+{
+  "challenge": "anon-04",
+  "title": "A function and a law (04)",
+  "kind": "contract",
+  "outcome": "proved",
+  "checked_at": "2026-12-20T20:23:00+00:00",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "rounds": [
+    {
+      "round": 1,
+      "kernel_exit": 0,
+      "admitted": 1,
+      "rejected": 0,
+      "holes": 0,
+      "errors": [],
+      "model_seconds": 7.336752791998151,
+      "kernel_seconds": 0.47167162500409177,
+      "tokens_in": 11459,
+      "tokens_out": 561,
+      "cost_usd": 0.021904399999999997,
+      "note": "",
+      "status": "accepted"
+    }
+  ],
+  "round_count": 1,
+  "wall_seconds": 9.2,
+  "tokens_in": 11459,
+  "tokens_out": 561,
+  "gate": [
+    {
+      "name": "no axioms, postulates or pragmas in Solution.antt",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "antt check src (no holes, no cache) exits 0",
+      "ok": true,
+      "detail": "exit 0"
+    },
+    {
+      "name": "antt report verdict is \"accepted\"",
+      "ok": true,
+      "detail": "accepted"
+    },
+    {
+      "name": "no axioms reached",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "spec, harness and project file unchanged",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "kernel_verdict": "accepted",
+  "kernel_build": "src-30cb26e4f61e9d0610518756ac63270f8b8c56279940d90864c727467f299c4d.unidentified-68431-1797798180138670000",
+  "rattle_commit": "3237c1496bb7566637d2bacf51c67d8c984d4e56",
+  "spec_sha256": "68daedd251e76fdf2744c85cb316eb6815d192043ec1d6c0da2efd2932b36d09",
+  "solution_sha256": "0a25b69caf6b22741374b0b1f28c6889cec7b284bcd6cf9b7523c29a2db70b23",
+  "statement_sha256": "57cea42a0bb46e976d82f466d906822673eb0ef7be37fe0fd90ec6aec857391b"
+}

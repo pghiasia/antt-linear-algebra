@@ -1,0 +1,6 @@
+-- The same statement by the arithmetic tactic for integers. The gate must accept this.
+from challenge.Spec use Claim
+from native.Int use linear
+
+pub proof : Claim
+proof = λ x y. omega linear

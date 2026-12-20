@@ -1,0 +1,213 @@
+{
+  "checked_at": "2026-12-20T20:28:48+00:00",
+  "ok": true,
+  "runs": [
+    {
+      "model": "claude-opus-5-5",
+      "challenge": "anon-01",
+      "run": "20261220T202210Z",
+      "ok": true,
+      "outcome": "proved",
+      "kernel_verdict": "accepted",
+      "spec_matches_receipt_and_lock": true
+    },
+    {
+      "model": "claude-opus-5-5",
+      "challenge": "anon-02",
+      "run": "20261220T202232Z",
+      "ok": true,
+      "outcome": "proved",
+      "kernel_verdict": "accepted",
+      "spec_matches_receipt_and_lock": true
+    },
+    {
+      "model": "claude-opus-5-5",
+      "challenge": "anon-03",
+      "run": "20261220T202241Z",
+      "ok": true,
+      "outcome": "proved",
+      "kernel_verdict": "accepted",
+      "spec_matches_receipt_and_lock": true
+    },
+    {
+      "model": "claude-opus-5-5",
+      "challenge": "anon-04",
+      "run": "20261220T202251Z",
+      "ok": true,
+      "outcome": "proved",
+      "kernel_verdict": "accepted",
+      "spec_matches_receipt_and_lock": true
+    },
+    {
+      "model": "claude-opus-5-5",
+      "challenge": "anon-05",
+      "run": "20261220T202300Z",
+      "ok": true,
+      "outcome": "proved",
+      "kernel_verdict": "accepted",
+      "spec_matches_receipt_and_lock": true
+    },
+    {
+      "model": "claude-opus-5-5",
+      "challenge": "anon-06",
+      "run": "20261220T202331Z",
+      "ok": true,
+      "outcome": "proved",
+      "kernel_verdict": "accepted",
+      "spec_matches_receipt_and_lock": true
+    },
+    {
+      "model": "claude-opus-5-5",
+      "challenge": "anon-07",
+      "run": "20261220T202353Z",
+      "ok": true,
+      "outcome": "proved",
+      "kernel_verdict": "accepted",
+      "spec_matches_receipt_and_lock": true
+    },
+    {
+      "model": "claude-opus-5-5",
+      "challenge": "la-00-entrywise",
+      "run": "20261220T201626Z",
+      "ok": true,
+      "outcome": "proved",
+      "kernel_verdict": "accepted",
+      "spec_matches_receipt_and_lock": true
+    },
+    {
+      "model": "claude-opus-5-5",
+      "challenge": "la-01-dot-symmetric",
+      "run": "20261220T201639Z",
+      "ok": true,
+      "outcome": "proved",
+      "kernel_verdict": "accepted",
+      "spec_matches_receipt_and_lock": true
+    },
+    {
+      "model": "claude-opus-5-5",
+      "challenge": "la-02-dot-additive",
+      "run": "20261220T201659Z",
+      "ok": true,
+      "outcome": "proved",
+      "kernel_verdict": "accepted",
+      "spec_matches_receipt_and_lock": true
+    },
+    {
+      "model": "claude-opus-5-5",
+      "challenge": "la-03-transpose-twice",
+      "run": "20261220T201721Z",
+      "ok": true,
+      "outcome": "proved",
+      "kernel_verdict": "accepted",
+      "spec_matches_receipt_and_lock": true
+    },
+    {
+      "model": "claude-opus-5-5",
+      "challenge": "la-04-trace-additive",
+      "run": "20261220T201727Z",
+      "ok": true,
+      "outcome": "proved",
+      "kernel_verdict": "accepted",
+      "spec_matches_receipt_and_lock": true
+    },
+    {
+      "model": "claude-opus-5-5",
+      "challenge": "la-05-product-transpose",
+      "run": "20261220T201746Z",
+      "ok": true,
+      "outcome": "proved",
+      "kernel_verdict": "accepted",
+      "spec_matches_receipt_and_lock": true
+    },
+    {
+      "model": "claude-opus-5-5",
+      "challenge": "la-06-adjoint",
+      "run": "20261220T201809Z",
+      "ok": true,
+      "outcome": "proved",
+      "kernel_verdict": "accepted",
+      "spec_matches_receipt_and_lock": true
+    },
+    {
+      "model": "claude-opus-5-5",
+      "challenge": "la-07-det-product",
+      "run": "20261220T201831Z",
+      "ok": true,
+      "outcome": "proved",
+      "kernel_verdict": "accepted",
+      "spec_matches_receipt_and_lock": true
+    },
+    {
+      "model": "claude-opus-5-5",
+      "challenge": "la-08-det-naturals",
+      "run": "20261220T201850Z",
+      "ok": true,
+      "outcome": "refuted",
+      "kernel_verdict": "accepted",
+      "spec_matches_receipt_and_lock": true
+    },
+    {
+      "model": "claude-opus-5-5",
+      "challenge": "law-01-dot-symmetric",
+      "run": "20261220T202434Z",
+      "ok": true,
+      "outcome": "proved",
+      "kernel_verdict": "accepted",
+      "spec_matches_receipt_and_lock": true
+    },
+    {
+      "model": "claude-opus-5-5",
+      "challenge": "law-02-dot-additive",
+      "run": "20261220T202455Z",
+      "ok": true,
+      "outcome": "proved",
+      "kernel_verdict": "accepted",
+      "spec_matches_receipt_and_lock": true
+    },
+    {
+      "model": "claude-opus-5-5",
+      "challenge": "law-03-transpose-twice",
+      "run": "20261220T202522Z",
+      "ok": true,
+      "outcome": "proved",
+      "kernel_verdict": "accepted",
+      "spec_matches_receipt_and_lock": true
+    },
+    {
+      "model": "claude-opus-5-5",
+      "challenge": "law-04-trace-additive",
+      "run": "20261220T202533Z",
+      "ok": true,
+      "outcome": "proved",
+      "kernel_verdict": "accepted",
+      "spec_matches_receipt_and_lock": true
+    },
+    {
+      "model": "claude-opus-5-5",
+      "challenge": "law-05-product-transpose",
+      "run": "20261220T202550Z",
+      "ok": true,
+      "outcome": "proved",
+      "kernel_verdict": "accepted",
+      "spec_matches_receipt_and_lock": true
+    },
+    {
+      "model": "claude-opus-5-5",
+      "challenge": "law-06-det-product",
+      "run": "20261220T202615Z",
+      "ok": true,
+      "outcome": "proved",
+      "kernel_verdict": "accepted",
+      "spec_matches_receipt_and_lock": true
+    },
+    {
+      "model": "claude-opus-5-5",
+      "challenge": "law-07-adjoint",
+      "run": "20261220T202644Z",
+      "ok": true,
+      "outcome": "proved",
+      "kernel_verdict": "accepted",
+      "spec_matches_receipt_and_lock": true
+    }
+  ]
+}

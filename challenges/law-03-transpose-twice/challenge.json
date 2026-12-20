@@ -1,0 +1,6 @@
+{
+  "order": 114,
+  "title": "A transpose that undoes itself",
+  "kind": "contract",
+  "summary": "Implement `transpose` and prove `involutive`."
+}

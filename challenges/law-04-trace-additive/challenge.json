@@ -1,0 +1,6 @@
+{
+  "order": 116,
+  "title": "An additive trace",
+  "kind": "contract",
+  "summary": "Implement `trace` and prove `additive`."
+}

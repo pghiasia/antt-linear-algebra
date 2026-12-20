@@ -1,0 +1,6 @@
+-- Calibration only: adding two integers in either order gives the same number.
+from native.Int use ℤ, ◌+◌
+from std.Path use ◌≡◌
+
+abbrev pub Claim : Type 0
+Claim = (x y : ℤ) → x + y ≡ y + x

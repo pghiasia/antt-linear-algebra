@@ -1,0 +1,14 @@
+-- A function and a law.
+from native.Int use ℤ, ◌+◌
+from std.Path use ◌≡◌
+
+pub record Two : Type 0 where
+  pub x : ℤ
+  pub y : ℤ
+
+abbrev pub g : Two → Two → Two
+g r s = record { x = r.x + s.x; y = r.y + s.y }
+
+pub record Contract : Type 0 where
+  pub f : Two → Two → ℤ
+  pub law : (r s t : Two) → f (g r s) t ≡ f r t + f s t
